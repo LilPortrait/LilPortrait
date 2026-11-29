@@ -5,4 +5,4 @@ Turn a pet photo into a custom pet portrait in the browser. Free preview, no sig
 - [Custom pet portrait](https://lilportrait.com/) — convert your cat or dog photo into a custom pet portrait
 - [Custom pet portrait from photo](https://lilportrait.com/) — six art styles, free preview, instant download
 
-Made by limengi · [Website](https://lilportrait.com/)
+Made by LilPortrait · [Website](https://lilportrait.com/)
